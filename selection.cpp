@@ -9,13 +9,17 @@ int main(){
                 minIndex = j;
         }
         swap(arr[i],arr[minIndex]);
-        cout << "Pass " << i + 1 << ": ";
+        //cout << "Pass " << i + 1 << ": ";
         for (int k = 0; k < 5; k++)
             cout << arr[k] << " ";
         cout << endl;
     }
+    cout<<"sorted array "<<endl;
+    for(int i=0;i<5;i++){
+        cout<<arr[i]<<" "<<endl;
+    }
     cout << "Lowest Price: " << arr[0] << endl;
     cout << "Highest Price: " << arr[4] << endl;
-        return 0;
+    return 0;
 }
 //time complexity =O(n^2)
