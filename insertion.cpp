@@ -3,13 +3,13 @@ using namespace std;
 int main(){
     int arr[5] = {60, 30, 80, 20, 50};
     for (int i = 1; i < 5; i++){
-        int key = arr[i];
-        int j = i - 1;
-        while (j >= 0 && arr[j] > key){
-            arr[j + 1] = arr[j];
-            j--;
+        int current = arr[i];
+        int pre = i - 1;
+        while (pre >= 0 && arr[pre] > current){
+            arr[pre + 1] = arr[pre];
+            pre--;
         }
-        arr[j + 1] = key;
+        arr[pre + 1] = current;
         cout << "Step " << i << ": ";
         for (int k = 0; k < 5; k++)
             cout << arr[k] << " ";
